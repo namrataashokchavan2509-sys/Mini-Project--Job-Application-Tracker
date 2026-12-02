@@ -85,6 +85,4 @@ This project treats security as a first-class concern, not an afterthought. See 
 
 A sample project report has been added for students reference. See ['Sample_project_report.docx'](./Sample_project_report.docx). Student must prepare their project report as per the format prescribed by their respective colleges
 
-## Author
 
-Built by Bunty as a hands-on portfolio project while transitioning into a full-stack/security-conscious development role.
